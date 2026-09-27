@@ -1,7 +1,7 @@
 ---
 
-**GODSEYE** — Built for small and mid-sized MSPs that need powerful tools without the enterprise price tag.
+**GODSEYE** · A self-hosted IT workspace from MSAP Group LLC.
 
-Self-hosted. Practical. Built to help MSPs protect clients, simplify operations, and control costs.
+[Start here](Getting-Started) · [Explore the app](Explore-GODSEYE) · [Get help](Help-and-Troubleshooting) · [Sponsor the project](https://github.com/sponsors/msapgroup)
 
-© 2026 MSAPGROUP LLC. All rights reserved.
+© 2026 MSAP Group LLC.
