@@ -12,7 +12,7 @@ Extract the downloaded server ZIP and run its included installer:
 
 ```bash
 mkdir -p ~/godseye
-unzip ~/Downloads/GODSEYE-v4.31.0-with-agent.zip -d ~/godseye
+unzip GODSEYE-server*.zip -d ~/godseye
 cd ~/godseye
 chmod +x install.sh
 sudo ./install.sh --fresh
