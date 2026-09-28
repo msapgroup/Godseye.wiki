@@ -4,11 +4,15 @@ Get from an empty Raspberry Pi or Linux server to your first useful GODSEYE view
 
 ## 1. Prepare the host
 
-Use a supported Raspberry Pi OS, Debian, or Ubuntu-style Linux system with systemd. An SSD or NVMe drive is recommended for continuous monitoring. Put the appliance on a trusted LAN or VPN; do not expose it directly to the public Internet. Download the current [server bundle](https://github.com/msapgroup/Godseye/releases/latest) before installing. Check the asset name on the release page; the example below uses v4.31.0.
+Use a supported Raspberry Pi OS, Debian, or Ubuntu-style Linux system with systemd. An SSD or NVMe drive is recommended for continuous monitoring. Put the appliance on a trusted LAN or VPN; do not expose it directly to the public Internet. Choose the current [server release ZIP](https://github.com/msapgroup/Godseye/releases/latest) or clone the repository with Git.
 
 ## 2. Install
 
-Extract the downloaded server ZIP and run its included installer:
+Choose one of these two options and run the installer from the directory containing `install.sh`.
+
+### Option 1 — Download the server ZIP
+
+Download the current [server release](https://github.com/msapgroup/Godseye/releases/latest), then extract the ZIP and run its installer:
 
 ```bash
 mkdir -p ~/godseye
@@ -19,6 +23,19 @@ sudo ./install.sh --fresh
 ```
 
 If the release ZIP has a different name or extracts into a subfolder, adjust the path and change into the directory containing `install.sh`.
+
+### Option 2 — Clone the repository
+
+With Git installed, clone the current `main` branch into a new directory and run the same installer:
+
+```bash
+git clone --depth 1 --branch main https://github.com/msapgroup/Godseye.git ~/godseye
+cd ~/godseye
+chmod +x install.sh
+sudo ./install.sh --fresh
+```
+
+The clone follows the latest `main` branch; use the release ZIP when you want a specific packaged release. The clone target directory must not already exist.
 
 Open `http://YOUR-GODSEYE-IP:8080` from a trusted device. The initial username is **admin**. There is **no default admin password**; create it on the first-run setup page. Configure HTTPS through the included reverse-proxy helper when appropriate.
 
